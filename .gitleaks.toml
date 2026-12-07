@@ -1,0 +1,12 @@
+# Gitleaks configuration: keep all default rules, and allow-list only known test fixtures.
+title = "gitleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Test fixtures and generated files"
+paths = [
+  '''(^|/)testdata/''',
+  '''(^|/)package-lock\.json$''',
+]

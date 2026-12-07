@@ -1,0 +1,10 @@
+Domain,ID,Question,Score (0-2),Module
+Code,C1,Every change to the default branch needs a reviewed pull request,,4 8
+Dependencies,D1,Lockfiles are committed and CI installs from them,,5 9
+Pipeline,P1,Workflows set least-privilege permissions explicitly,,8
+Supply chain,S1,An SBOM is produced for every release,,5 9
+Containers and Kubernetes,K1,Images run as non-root from pinned minimal base images,,11
+Cloud and IaC,I1,All infrastructure changes go through IaC with a scanned plan,,13
+Secrets and identity,A1,No long-lived cloud keys are stored in CI (OIDC is used),,10
+Detect and respond,R1,Cloud and CI/CD audit logs are stored in a separate account,,16
+Governance,G1,Remediation SLAs are written and time to remediate is reported,,15
