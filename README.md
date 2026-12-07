@@ -6,7 +6,7 @@ Free, working samples from **DevSecOps Field Guide: From First Pipeline to Produ
 |---|---|
 | `.github/workflows/secret-scan.yml` | A least-privilege, SHA-pinned GitHub Actions workflow that fails on leaked secrets (Gitleaks) |
 | `.gitleaks.toml` | Gitleaks config: all default rules, with test fixtures allow-listed |
-| `.github/dependabot.yml` | Weekly dependency and GitHub Actions updates |
+| `.github/dependabot.yml` | Weekly updates for GitHub Actions and the sample app's Python requirements |
 | `checklists/pr-security-checklist.md` | A pull request security review checklist |
 | `self-assessment-lite.csv` | A 9-question DevSecOps maturity quick-check (one question per domain); score each 0–2 |
 | `sample-app/` | A minimal Python service used to test the pipeline |

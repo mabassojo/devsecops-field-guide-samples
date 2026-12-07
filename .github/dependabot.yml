@@ -1,14 +1,12 @@
+# Dependabot for the samples repository: GitHub Actions and the sample app's Python requirements.
 version: 2
 updates:
-  - package-ecosystem: "npm"
+  - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
-    labels:
-      - "dependencies"
-      - "security"
 
-  - package-ecosystem: "github-actions"
-    directory: "/"
+  - package-ecosystem: "pip"
+    directory: "/sample-app"
     schedule:
       interval: "weekly"
