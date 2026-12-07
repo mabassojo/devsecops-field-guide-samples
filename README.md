@@ -15,7 +15,7 @@ Tool versions were current in December 2026. Check for newer releases before use
 
 ## The full guide
 
-The guide has 17 modules, 12 CI-tested labs, a full 27-question self-assessment with a 30/60/90-day rollout, 65 interview Q&As, and a 20-file templates pack (reference pipeline, Kubernetes and Terraform baselines, incident runbooks and forms):
+The guide has 17 modules, 12 hands-on labs (Labs 3–12 tested automatically), a full 27-question self-assessment with a 30/60/90-day rollout, 65 interview Q&As, and a 20-file templates pack (reference pipeline, Kubernetes and Terraform baselines, incident runbooks and forms):
 https://ennlighteacademy.gumroad.com/l/sjfni
 
 ## Licence
